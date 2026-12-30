@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Add Entry · Expense Tracker</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="phone-shell">
+    <header class="page-header">
+      <h1>Add Entry</h1>
+      <span class="header-badge">PKR</span>
+    </header>
+
+    <main class="content">
+      <div class="toggle-group">
+        <button type="button" class="toggle-btn expense active" id="toggleExpense">Expense</button>
+        <button type="button" class="toggle-btn income" id="toggleIncome">Income</button>
+      </div>
+
+      <form id="entryForm" class="card" style="display:flex;flex-direction:column;gap:14px;">
+        <div class="amount-box">
+          <div class="amount-input-wrap">
+            <span class="currency-prefix">PKR</span>
+            <input type="number" id="amountInput" class="amount-input" placeholder="0" min="1" step="any" required />
+          </div>
+          <p class="hint">Enter Amount</p>
+        </div>
+
+        <div>
+          <span class="field-label">Category Suggestions</span>
+          <div class="chips" id="categoryChips"></div>
+        </div>
+
+        <div>
+          <label class="field-label" for="titleInput">Title / Note</label>
+          <input type="text" id="titleInput" class="text-input" placeholder="e.g. Lunch, Ride, Freelance" />
+        </div>
+
+        <div>
+          <label class="field-label" for="dateInput">Date</label>
+          <input type="date" id="dateInput" class="text-input" required />
+        </div>
+
+        <button type="submit" class="btn-primary" id="submitBtn">Add Expense</button>
+        <p class="toast" id="toast"></p>
+      </form>
+    </main>
+
+    <nav class="bottom-nav">
+      <a class="nav-link active" href="index.html">Add</a>
+      <a class="nav-link" href="analytics.html">Analytics</a>
+      <a class="nav-link" href="transactions.html">Pie & List</a>
+    </nav>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Transactions · Expense Tracker</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="phone-shell">
+    <header class="page-header">
+      <h1>Transactions</h1>
+      <span class="header-badge">Pie Chart</span>
+    </header>
+
+    <main class="content">
+      <div class="kpi-grid">
+        <select id="monthSelect" class="select-input"></select>
+        <select id="typeSelect" class="select-input">
+          <option value="expense">Expenses</option>
+          <option value="income">Income</option>
+        </select>
+      </div>
+
+      <section class="card">
+        <div class="canvas-wrap">
+          <canvas id="pieChart" width="210" height="210"></canvas>
+        </div>
+        <div class="legend" id="pieLegend"></div>
+      </section>
+
+      <div class="kpi">
+        <span>Top Category</span>
+        <strong id="topCategoryText">No data</strong>
+      </div>
+
+      <section class="tx-list" id="txList"></section>
+    </main>
+
+    <nav class="bottom-nav">
+      <a class="nav-link" href="index.html">Add</a>
+      <a class="nav-link" href="analytics.html">Analytics</a>
+      <a class="nav-link active" href="transactions.html">Pie & List</a>
+    </nav>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
